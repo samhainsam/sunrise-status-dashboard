@@ -148,6 +148,10 @@ tail -n 40 logs/health.log
 | `Warning` | Something needs attention |
 | `Critical` | A serious issue has been detected |
 
+<img width="400" height="700" alt="IMG_9296" src="https://github.com/user-attachments/assets/723e4ba8-0ea4-4b06-a543-422dae4e6e00" />
+<img width="400" height="700" alt="IMG_9295" src="https://github.com/user-attachments/assets/9429b692-38bd-4562-a731-3dc9bf58470c" />
+
+
 ## Security Notes
 
 - Keep API keys in the `.env` file.
