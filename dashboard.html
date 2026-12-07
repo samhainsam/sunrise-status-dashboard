@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel de estado🌞Sunrise Lamp</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header class="header-card">
+        <h1>Panel de estado🌞Sunrise Lamp</h1>
+        <p>Última comprobación: {{ report.timestamp }}</p>
+
+        <div class="status {{ {'Correcto': 'ok', 'Atención': 'warning', 'Crítico': 'critical'}[report.overall_status] }}">
+            Estado general: {{ report.overall_status }}
+        </div>
+    </header>
+
+    <main>
+        {% for check in report.checks %}
+        <section class="card {{ {'Correcto': 'ok', 'Atención': 'warning', 'Crítico': 'critical'}[check.status] }}">
+            <h2>{{ check.name }}</h2>
+            <p class="badge">{{ check.status }}</p>
+
+            <ul>
+                {% for key, value in check.details.items() %}
+                <li><strong>{{ key }}:</strong> {{ value }}</li>
+                {% endfor %}
+            </ul>
+
+            {% if check.alerts %}
+            <div class="alerts">
+                <h3>Alerts</h3>
+                <ul>
+                    {% for alert in check.alerts %}
+                    <li>{{ alert }}</li>
+                    {% endfor %}
+                </ul>
+            </div>
+            {% endif %}
+        </section>
+        {% endfor %}
+    </main>
+</body>
+</html>
