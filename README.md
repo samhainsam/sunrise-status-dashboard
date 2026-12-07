@@ -170,7 +170,8 @@ tail -n 40 logs/health.log
 ## Author
 
 Created by [samhainsam](https://github.com/samhainsam) as a hands-on Raspberry Pi, Python, Flask, and technical support project.
-Background artwork and visual design by [samhainsam](https://samhainsam.art) 
+Artwork, background images, and visual design by [samhainsam](https://samhainsam.art)  
+Made with love for a cozy Raspberry Pi setup. 💌
 Images are original artwork created for this project.
 Please do not reuse or redistribute them without permission.
 
