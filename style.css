@@ -1,0 +1,131 @@
+body {
+    font-family: Verdana, sans-serif;
+    color: #FECFFF;
+    margin: 0;
+    padding: 2rem;
+    min-height: 100vh;
+
+   background-image:
+       linear-gradient(
+            rgba(40, 12, 30, 0.70),
+            rgba(40, 12, 30, 0.70)
+        ),
+
+       url("/static/images/YOUR_IMAGE.jpg");
+
+      background-size: contain;
+      background-position: center;
+      background-repeat: repeat;
+      background-attachment: scroll;
+}
+
+.header-card {
+    background: rgba(52, 9, 38, 0.85);
+    color: #FECFFF;
+    padding: 1.5rem;
+    border-radius: 14px;
+    border-left: 6px solid #CBE432;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.30);
+    max-width: 980px;
+    margin: 0 auto 2rem auto;
+    text-align: center;
+}
+
+.header-card h1 {
+    margin-top: 0;
+    color: #FECFFF;
+}
+
+.header-card p {
+    margin-bottom: 1rem;
+}
+
+.status {
+    display: inline-block;
+    padding: 0.6rem 1.2rem;
+    border-radius: 999px;
+    font-weight: bold;
+    color: #2b0f1c;
+}
+
+.ok {
+    background: #CBE432;
+}
+
+.warning {
+    background: #a87208;
+}
+
+.critical {
+    background: #a4262c;
+}
+
+main {
+    display: grid;
+    gap: 0.8rem;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    max-width: 980px;
+    margin: 0 auto;
+}
+
+.card {
+    background: rgba(52, 9, 38, 0.72);
+    color: #FECFFF;
+    padding: 1rem;
+    border-radius: 14px;
+    border-left: 6px solid #CBE432;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.30);
+}
+
+.card.ok {
+    border-left-color: #CBE432;
+}
+
+.card.warning {
+    border-left-color: #f1c40f;
+}
+
+.card.critical {
+    border-left-color: #e74c3c;
+}
+
+.badge {
+    font-weight: bold;
+    color: #2b0f1c;
+    display: inline-block;
+    padding: 0.3rem 0.8rem;
+    border-radius: 999px;
+    background: #CBE432;
+}
+
+.card.warning .badge {
+    background: #e9a13b;
+}
+
+.card.critical .badge {
+    background:  #e74c3c;
+    color: #ffffff;
+}
+
+.alerts {
+    margin-top: 1rem;
+    padding: 0.8rem;
+    background: rgba(231, 76, 60, 0.20);
+    border-radius: 8px;
+    border-left: 4px solid #e74c3c;
+}
+
+.card h2 {
+    font-size: 1.15rem;
+    margin: 0 0 0.5rem 0;
+}
+
+.card ul {
+    margin: 0;
+    padding-left: 1.1rem;
+    line-height: 1.45;
+}
+
+.badge {
+    font-size: 0.85rem;
+}
