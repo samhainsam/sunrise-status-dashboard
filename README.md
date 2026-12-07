@@ -165,4 +165,4 @@ tail -n 40 logs/health.log
 
 ## Author
 
-Created by @samhainsam as a hands-on Raspberry Pi, Python, Flask, and technical support project.
+Created by [samhainsam](https://github.com/samhainsam) as a hands-on Raspberry Pi, Python, Flask, and technical support project.
