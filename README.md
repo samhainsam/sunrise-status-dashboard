@@ -175,3 +175,7 @@ Made with love for a cozy Raspberry Pi setup. 💌
 Images are original artwork created for this project.
 Please do not reuse or redistribute them without permission.
 
+## License
+
+GNU General Public License v3.0
+
