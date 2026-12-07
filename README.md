@@ -3,7 +3,7 @@
 A lightweight Flask-based status dashboard for a Raspberry Pi.  
 It monitors the Raspberry Pi system, Internet connectivity, a custom Sunrise Lamp API, and a Kavita media server.
 
-The dashboard is designed for personal use.
+The dashboard is designed for personal use and runs locally on port 5050.
 
 ## Features
 
