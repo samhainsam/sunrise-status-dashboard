@@ -1,4 +1,4 @@
-.env
+.gitignore .env
 venv/
 __pycache__/
 logs/
