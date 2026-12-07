@@ -89,7 +89,7 @@ def check_service(service_name):
 
     return {
         "name": f"Service: {service_name}",
-        "status": "OK" if active else "Crítico",
+        "status": "Correcto" if active else "Crítico",
         "details": {
             "Service status": result["output"] or "Unknown"
         },
