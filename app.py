@@ -1,4 +1,4 @@
-from flask import Flask, render_template, send_from_directory
+from flask import Flask, render_template
 from checks import run_all_checks, save_log
 
 app = Flask(__name__)
