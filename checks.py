@@ -3,8 +3,8 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-SUNRISE_LAMP_URL = os.getenv("SUNRISE_LAMP_URL", "http://127.0.0.0:5000/status")
-KAVITA_URL = os.getenv("KAVITA_URL", "http://127.0.0.0:5001")
+SUNRISE_LAMP_URL = os.getenv("SUNRISE_LAMP_URL", "http://127.0.0.1:5000/status")
+KAVITA_URL = os.getenv("KAVITA_URL", "http://127.0.0.1:5001")
 KAVITA_API_KEY = os.getenv("KAVITA_API_KEY", "")
 
 import subprocess
