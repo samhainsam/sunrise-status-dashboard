@@ -3,7 +3,7 @@
 A lightweight Flask-based status dashboard for a Raspberry Pi.  
 It monitors the Raspberry Pi system, Internet connectivity, a custom Sunrise Lamp API, and a Kavita media server.
 
-The dashboard is designed for personal use on a private Tailscale network.
+The dashboard is designed for personal use.
 
 ## Features
 
@@ -71,8 +71,8 @@ nano .env
 Add your configuration:
 
 ```env
-SUNRISE_LAMP_URL=http://127.0.0.0:5000/status
-KAVITA_URL=http://127.0.0.0:5001
+SUNRISE_LAMP_URL=http://127.0.0.1:5000/status
+KAVITA_URL=http://127.0.0.1:5001
 KAVITA_API_KEY=your_kavita_api_key
 ```
 
@@ -89,7 +89,7 @@ python app.py
 The dashboard will be available at:
 
 ```text
-http://127.0.0.0:5050/dashboard
+http://127.0.0.1:5050/dashboard
 ```
 
 ## Run as a systemd Service
@@ -125,7 +125,7 @@ sudo journalctl -u sunrise-status -n 40 --no-pager
 Check the dashboard API locally:
 
 ```bash
-curl -s http://127.0.0.0:5050/api/health | python3 -m json.tool
+curl -s http://127.0.0.1:5050/api/health | python3 -m json.tool
 ```
 
 Check that the systemd service is running:
