@@ -31,6 +31,7 @@ sunrise-status-dashboard/
 │   └── health.log       # Health-check log
 ├── requirements.txt     # Python dependencies
 └── venv/                # Python virtual environment
+└── .gitignore           
 ```
 
 ## How It Works
