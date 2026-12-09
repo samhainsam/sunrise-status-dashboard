@@ -164,7 +164,7 @@ tail -n 40 logs/health.log
 - Using a virtual environment and `requirements.txt`.
 - Keeping secrets out of Git with `.env` and `.gitignore`.
 - Technical documentation and project organisation.
-  
+
 ## Security Notes
 
 - Keep API keys in the `.env` file.
@@ -179,6 +179,10 @@ tail -n 40 logs/health.log
 - Add historical graphs for CPU, memory, and temperature.
 - Add authentication before exposing the dashboard outside the private network.
 - Replace the Flask development server with a production WSGI server if the project is made publicly available.
+  
+## Related projects
+
+- [sunrise-lamp](https://github.com/samhainsam/sunrise-lamp): the LED lamp whose `/status` endpoint this dashboard reads.
 
 ## Author
 
