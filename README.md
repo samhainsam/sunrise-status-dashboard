@@ -153,6 +153,18 @@ tail -n 40 logs/health.log
 
 <img width="400" height="700" alt="IMG_9296" src="https://github.com/user-attachments/assets/723e4ba8-0ea4-4b06-a543-422dae4e6e00" />
 
+## Learning
+
+- Building a Flask dashboard with separate routes, checks and templates.
+- Collecting system metrics (CPU, memory, disk, temperature) with `psutil`.
+- Checking services over HTTP with `requests`, including a Kavita API key kept in `.env`.
+- Turning raw results into one overall status (`Correct`, `Warning`, `Critical`).
+- Writing health-check logs to a file.
+- Running a Python app as a systemd service and reading its logs with `journalctl`.
+- Using a virtual environment and `requirements.txt`.
+- Keeping secrets out of Git with `.env` and `.gitignore`.
+- Technical documentation and project organisation.
+  
 ## Security Notes
 
 - Keep API keys in the `.env` file.
