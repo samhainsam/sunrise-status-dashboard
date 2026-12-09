@@ -165,6 +165,18 @@ tail -n 40 logs/health.log
 - Keeping secrets out of Git with `.env` and `.gitignore`.
 - Technical documentation and project organisation.
 
+## Problems encountered
+
+1. Kavita API: I confused the OPDS URL with an API key. The key has to be generated in the Kavita user settings itself.
+2. The background image did not load: the browser could not reach the file where it was stored.
+3. The layout looked too plain and needed several rounds of HTML and CSS adjustments.
+
+## Applied solutions
+
+- Created a dedicated API key in Kavita and stored it in `.env` as `KAVITA_API_KEY`.
+- Moved the image into `static/images/` and referenced it through Flask's static route, so the browser can request it.
+- Iterated on `style.css` and `dashboard.html` to improve the layout, colours and visual style.
+
 ## Security Notes
 
 - Keep API keys in the `.env` file.
